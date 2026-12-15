@@ -20,6 +20,7 @@ add_executable(lumera
     src/Lumie.cpp
     src/Seekra.cpp
     src/Deltaframe.cpp
+    src/Jellie.cpp
 )
 
 target_include_directories(lumera PRIVATE

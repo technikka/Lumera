@@ -1,6 +1,7 @@
 #pragma once
 
 #include "Deltaframe.hpp"
+#include "Jellie.hpp"
 #include "Lumie.hpp"
 #include "Seekra.hpp"
 #include "SpatialGrid.hpp"
@@ -21,6 +22,7 @@ class World {
     std::vector<Lumie> lumies;
     Seekra seekra;
     Deltaframe deltaframe;
+    Jellie jellie;
 
     void InitializeLumies();
     void UpdateLumies();

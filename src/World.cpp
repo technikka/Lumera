@@ -10,7 +10,8 @@ World::World(sf::RenderWindow& window)
     : window(window),
       spatial_grid(window),
       seekra(window_size),
-      deltaframe(window_size) {
+      deltaframe(window_size),
+      jellie(window_size) {
     InitializeLumies();
 }
 
@@ -72,6 +73,7 @@ void World::Draw() {
         lumie.Draw(window);
     }
     deltaframe.Draw(window);
+    jellie.Draw(window);
 }
 
 void World::TogglePause() { paused = !paused; }
