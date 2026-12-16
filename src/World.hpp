@@ -2,7 +2,7 @@
 
 #include "Deltaframe.hpp"
 #include "Jellie.hpp"
-#include "Lumie.hpp"
+#include "Microcosm.hpp"
 #include "Seekra.hpp"
 #include "SpatialGrid.hpp"
 
@@ -15,15 +15,10 @@ class World {
 
    private:
     bool paused = false;
-    const int lumie_count = 20;
+    std::unique_ptr<Microcosm> microcosm;
     sf::RenderWindow& window;
     sf::Vector2u window_size = window.getSize();
-    SpatialGrid spatial_grid;
-    std::vector<Lumie> lumies;
-    Seekra seekra;
-    Deltaframe deltaframe;
-    Jellie jellie;
-
-    void InitializeLumies();
-    void UpdateLumies();
+    // Seekra seekra;
+    // Deltaframe deltaframe;
+    // Jellie jellie;
 };

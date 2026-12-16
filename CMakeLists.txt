@@ -21,6 +21,9 @@ add_executable(lumera
     src/Seekra.cpp
     src/Deltaframe.cpp
     src/Jellie.cpp
+    src/Microcosm.cpp 
+    src/Sandbox.cpp 
+    src/MarineMicrocosm.cpp 
 )
 
 target_include_directories(lumera PRIVATE
