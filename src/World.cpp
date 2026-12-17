@@ -6,9 +6,9 @@
 
 World::World(sf::RenderWindow& window) : window(window) {
     // load Sandbox
-    microcosm = std::make_unique<Sandbox>(window);
+    // microcosm = std::make_unique<Sandbox>(window);
     // load MarineMicrocosm
-    // microcosm = std::make_unique<Microcosm>(window);
+    microcosm = std::make_unique<MarineMicrocosm>(window);
 }
 
 void World::Update() {
